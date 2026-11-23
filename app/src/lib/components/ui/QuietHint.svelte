@@ -1,7 +1,7 @@
 <script lang="ts">
 	// A rule of thumb from the book, shown when the data drifts outside it.
 	// Never a gate, never red (tokens.md § hint).
-	import { HINT } from '$lib/ui/tokens';
+	import { HINT } from '#lib/ui/tokens.ts';
 
 	let { text }: { text: string } = $props();
 </script>

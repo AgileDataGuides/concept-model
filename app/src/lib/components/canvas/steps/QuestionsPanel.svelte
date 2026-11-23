@@ -3,11 +3,11 @@
 	// that come quickly, each walked across the Map. A question that cannot
 	// walk is the finding.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmQuestion, CmView } from '$lib/model/graph-view';
-	import { patchNode, setWalk, walkFor } from '$lib/model/graph-actions';
-	import { WALK_RESULTS } from '$lib/canon/steps';
-	import { CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmQuestion, CmView } from '#lib/model/graph-view.ts';
+	import { patchNode, setWalk, walkFor } from '#lib/model/graph-actions.ts';
+	import { WALK_RESULTS } from '#lib/canon/steps.ts';
+	import { CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../../ui/AddField.svelte';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import EditableText from '../../ui/EditableText.svelte';

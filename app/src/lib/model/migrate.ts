@@ -1,4 +1,4 @@
-import { MODEL_VERSION, type ConceptModel } from '$lib/types';
+import { MODEL_VERSION, type ConceptModel } from '#lib/types.ts';
 import { parseLegacyCardinality } from './rules';
 import { withoutMetrics } from './concept-kind';
 

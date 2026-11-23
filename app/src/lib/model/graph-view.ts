@@ -2,8 +2,8 @@
 // view in graph ids. Every view (Steps, Map, Definitions) reads this, and
 // never the native model, so the canvas stays mode-agnostic.
 
-import type { ContextNode, ContextLink } from '$lib/cp-shared';
-import { getNodeLabels } from '$lib/cp-shared';
+import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
+import { getNodeLabels } from '#lib/cp-shared.ts';
 import type {
 	BusinessStory,
 	DefinitionStatus,
@@ -16,7 +16,7 @@ import type {
 	StepNote,
 	W,
 	Walk
-} from '$lib/types';
+} from '#lib/types.ts';
 
 export interface CmConcept {
 	id: string;

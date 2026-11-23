@@ -2,7 +2,7 @@
 	// Click-to-edit text (DESIGN_SYSTEM.md § 6). A single click edits, blur or
 	// Enter saves, Escape cancels. With `paragraphs`, Enter adds a new line and
 	// only blur saves, for text that runs to several paragraphs, like a story.
-	import { CLICK_TO_EDIT, INPUT, TYPE } from '$lib/ui/tokens';
+	import { CLICK_TO_EDIT, INPUT, TYPE } from '#lib/ui/tokens.ts';
 
 	let {
 		value,

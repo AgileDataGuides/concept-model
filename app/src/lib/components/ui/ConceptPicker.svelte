@@ -2,8 +2,8 @@
 	// Search-or-create typeahead for a Concept (DESIGN_SYSTEM.md § 6, Typeahead
 	// Search). A new name creates the Concept on the spot, because in a real
 	// session a Relationship or an Event often sparks the Concept it needs.
-	import type { CmConcept } from '$lib/model/graph-view';
-	import { colorOf } from '$lib/constants/context-types';
+	import type { CmConcept } from '#lib/model/graph-view.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
 
 	let {
 		concepts,

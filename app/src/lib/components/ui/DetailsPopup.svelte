@@ -9,14 +9,14 @@
 	// Step 4 that does not hold the Concept, it starts with "Link to
 	// story", which links it at once (the shared editor's topFields).
 	import { getContext, untrack } from 'svelte';
-	import type { ContextNode, DataAdapter } from '$lib/cp-shared';
-	import ConceptCardEditModal from '$lib/components/canvas/ConceptCardEditModal.svelte';
-	import type { CmView } from '$lib/model/graph-view';
-	import { patchNode, placeConcept } from '$lib/model/graph-actions';
-	import { definitionSentence } from '$lib/model/definition';
-	import { DEFINITION_PARTS, DEFINITION_STATUSES } from '$lib/canon/steps';
-	import type { BusinessStory, DefinitionStatus } from '$lib/types';
-	import { BUTTON, INPUT, STORY_TEXT } from '$lib/ui/tokens';
+	import type { ContextNode, DataAdapter } from '#lib/cp-shared.ts';
+	import ConceptCardEditModal from '#lib/components/canvas/ConceptCardEditModal.svelte';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { patchNode, placeConcept } from '#lib/model/graph-actions.ts';
+	import { definitionSentence } from '#lib/model/definition.ts';
+	import { DEFINITION_PARTS, DEFINITION_STATUSES } from '#lib/canon/steps.ts';
+	import type { BusinessStory, DefinitionStatus } from '#lib/types.ts';
+	import { BUTTON, INPUT, STORY_TEXT } from '#lib/ui/tokens.ts';
 	import ChoiceChips from './ChoiceChips.svelte';
 	import ListEditor from './ListEditor.svelte';
 	import MultiChoiceChips from './MultiChoiceChips.svelte';

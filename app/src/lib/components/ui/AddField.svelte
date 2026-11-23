@@ -4,7 +4,7 @@
 	// for the new item (Step 2's roles) go in `children`, on a line above the
 	// field, so they are seen before Enter and any number of them fits.
 	import type { Snippet } from 'svelte';
-	import { BUTTON, INPUT } from '$lib/ui/tokens';
+	import { BUTTON, INPUT } from '#lib/ui/tokens.ts';
 
 	let {
 		placeholder,

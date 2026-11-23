@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { BusinessStory, Participant } from '$lib/types';
+import type { BusinessStory, Participant } from '#lib/types.ts';
 import { linkKey, roleMatrix } from './role-matrix';
 
 const people: Participant[] = [

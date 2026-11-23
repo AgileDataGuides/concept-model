@@ -4,13 +4,13 @@
 	// also feeds the Business Glossary. Agree the easy ones, flag the hard ones,
 	// and where people mean different things, say what the disagreement is.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { patchNode } from '$lib/model/graph-actions';
-	import { DEFINITION_PARTS, DEFINITION_STATUSES } from '$lib/canon/steps';
-	import { conceptsNamed, definitionSentence, partOneText } from '$lib/model/definition';
-	import type { DefinitionStatus } from '$lib/types';
-	import { BUTTON, CARD, CONCEPT_LINK, EMPTY_HINT, INPUT, ROW_ACTIONS, STEP_PANEL, STEP_RAIL, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { patchNode } from '#lib/model/graph-actions.ts';
+	import { DEFINITION_PARTS, DEFINITION_STATUSES } from '#lib/canon/steps.ts';
+	import { conceptsNamed, definitionSentence, partOneText } from '#lib/model/definition.ts';
+	import type { DefinitionStatus } from '#lib/types.ts';
+	import { BUTTON, CARD, CONCEPT_LINK, EMPTY_HINT, INPUT, ROW_ACTIONS, STEP_PANEL, STEP_RAIL, TYPE } from '#lib/ui/tokens.ts';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import EditableText from '../../ui/EditableText.svelte';
 	import ListEditor from '../../ui/ListEditor.svelte';

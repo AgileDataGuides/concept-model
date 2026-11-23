@@ -4,12 +4,12 @@
 	// a note on where it came from. With details, only the parked details, in
 	// two sections, detailed attributes then measurements: the Parked Details tab.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { park, setModelFields } from '$lib/model/graph-actions';
-	import { PARKED_DETAIL_ADD, PARKED_DETAIL_SECTIONS, PARKED_DETAILS_NAME, PARKED_KINDS, PARKED_LIST_NAME, isParkedDetail } from '$lib/canon/steps';
-	import type { ParkedItem, ParkedKind } from '$lib/types';
-	import { CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, STEP_PANEL, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { park, setModelFields } from '#lib/model/graph-actions.ts';
+	import { PARKED_DETAIL_ADD, PARKED_DETAIL_SECTIONS, PARKED_DETAILS_NAME, PARKED_KINDS, PARKED_LIST_NAME, isParkedDetail } from '#lib/canon/steps.ts';
+	import type { ParkedItem, ParkedKind } from '#lib/types.ts';
+	import { CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, STEP_PANEL, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../../ui/AddField.svelte';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import EditableText from '../../ui/EditableText.svelte';

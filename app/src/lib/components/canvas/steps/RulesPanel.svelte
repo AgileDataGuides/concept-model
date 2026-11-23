@@ -4,14 +4,14 @@
 	// can confirm a sentence and cannot confirm a crow's foot. The verbs are
 	// Step 6's, so here they only read: this step adds the how-many.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmRelationship, CmView } from '$lib/model/graph-view';
-	import { patchLink } from '$lib/model/graph-actions';
-	import { RULE_CHOICES, choiceToRuleEnd, hasBothEnds, pluralise, relationshipSentences, ruleEndToChoice, type RuleChoice } from '$lib/model/rules';
-	import { toRestate } from '$lib/model/status';
-	import { RULE_WORDS } from '$lib/canon/steps';
-	import type { RuleEnd } from '$lib/types';
-	import { CARD, EMPTY_HINT, HINT, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmRelationship, CmView } from '#lib/model/graph-view.ts';
+	import { patchLink } from '#lib/model/graph-actions.ts';
+	import { RULE_CHOICES, choiceToRuleEnd, hasBothEnds, pluralise, relationshipSentences, ruleEndToChoice, type RuleChoice } from '#lib/model/rules.ts';
+	import { toRestate } from '#lib/model/status.ts';
+	import { RULE_WORDS } from '#lib/canon/steps.ts';
+	import type { RuleEnd } from '#lib/types.ts';
+	import { CARD, EMPTY_HINT, HINT, TYPE } from '#lib/ui/tokens.ts';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import StateChip from '../../ui/StateChip.svelte';
 	import ToggleSwitch from '../../ui/ToggleSwitch.svelte';

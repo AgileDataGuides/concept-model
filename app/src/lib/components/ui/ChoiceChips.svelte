@@ -1,7 +1,7 @@
 <script lang="ts" generics="T extends string">
 	// Pick one value from a short closed list (tokens.md § choice_chips).
 	// With `allowClear`, clicking the active chip again clears the choice.
-	import { CHOICE_CHIPS } from '$lib/ui/tokens';
+	import { CHOICE_CHIPS } from '#lib/ui/tokens.ts';
 
 	let {
 		options,

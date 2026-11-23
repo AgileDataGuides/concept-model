@@ -5,11 +5,11 @@
 	// new one or an existing one with the typeahead, set each one's Domain, or
 	// take it out of the story without removing the Concept.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmConcept, CmView } from '$lib/model/graph-view';
-	import { addConcept, park, placeConcept } from '$lib/model/graph-actions';
-	import type { ParkedKind } from '$lib/types';
-	import { BUTTON, CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmConcept, CmView } from '#lib/model/graph-view.ts';
+	import { addConcept, park, placeConcept } from '#lib/model/graph-actions.ts';
+	import type { ParkedKind } from '#lib/types.ts';
+	import { BUTTON, CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../../ui/AddField.svelte';
 	import ConceptPicker from '../../ui/ConceptPicker.svelte';
 	import StoryText from '../../ui/StoryText.svelte';

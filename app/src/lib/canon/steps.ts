@@ -23,7 +23,7 @@ import type {
 	WalkResolution,
 	ParkedKind,
 	W
-} from '$lib/types';
+} from '#lib/types.ts';
 
 export interface StepCanon {
 	id: StepId;

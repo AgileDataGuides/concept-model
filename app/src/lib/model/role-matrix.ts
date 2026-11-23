@@ -3,7 +3,7 @@
 // told one of the stories it came from (Step 3 Told by, Step 4 stories), or
 // are one of that story's Stakeholders.
 
-import type { BusinessStory, Participant } from '$lib/types';
+import type { BusinessStory, Participant } from '#lib/types.ts';
 
 export interface RoleMatrixInput {
 	participants: Participant[];

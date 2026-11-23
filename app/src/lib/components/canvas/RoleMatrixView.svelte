@@ -7,13 +7,13 @@
 	// The cells are read only, because the link lives on the story. One click
 	// on a Concept or Domain name opens the Details editor, as in every view.
 	import { SvelteSet } from 'svelte/reactivity';
-	import type { ContextNode } from '$lib/cp-shared';
-	import type { CmConcept, CmDomain, CmView } from '$lib/model/graph-view';
-	import { linkKey, roleMatrix, type RoleLink } from '$lib/model/role-matrix';
-	import { nameList } from '$lib/model/status';
-	import { DEFINITION_PARTS, sevenWLabel } from '$lib/canon/steps';
-	import { partOneText } from '$lib/model/definition';
-	import { EMPTY_HINT, EVENT_MATRIX, INPUT, ROLE_MATRIX } from '$lib/ui/tokens';
+	import type { ContextNode } from '#lib/cp-shared.ts';
+	import type { CmConcept, CmDomain, CmView } from '#lib/model/graph-view.ts';
+	import { linkKey, roleMatrix, type RoleLink } from '#lib/model/role-matrix.ts';
+	import { nameList } from '#lib/model/status.ts';
+	import { DEFINITION_PARTS, sevenWLabel } from '#lib/canon/steps.ts';
+	import { partOneText } from '#lib/model/definition.ts';
+	import { EMPTY_HINT, EVENT_MATRIX, INPUT, ROLE_MATRIX } from '#lib/ui/tokens.ts';
 	import DetailsPopup from '../ui/DetailsPopup.svelte';
 
 	let { cm, nodes }: { cm: CmView; nodes: ContextNode[] } = $props();

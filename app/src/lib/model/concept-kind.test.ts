@@ -1,10 +1,10 @@
 // A Concept the Context Plane flagged Metric never reaches this app, by either load path.
 
 import { describe, expect, it } from 'vitest';
-import { getLanguage } from '$lib/languages';
-import type { ConceptModel } from '$lib/types';
+import { getLanguage } from '#lib/languages/index.ts';
+import type { ConceptModel } from '#lib/types.ts';
 import { migrateModel } from './migrate';
-import { conceptModelToContextPlane, contextPlaneToConceptModel, graphId } from '$lib/converters/context-plane';
+import { conceptModelToContextPlane, contextPlaneToConceptModel, graphId } from '#lib/converters/context-plane.ts';
 
 function modelWithAMetric(): ConceptModel {
 	return {

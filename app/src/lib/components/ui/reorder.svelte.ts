@@ -2,7 +2,7 @@
 // one reusable piece: native HTML5 drag from a grip, a blue line where the
 // item will land, and the dragged row faded. The caller writes the new order.
 
-import { DRAG_REORDER } from '$lib/ui/tokens';
+import { DRAG_REORDER } from '#lib/ui/tokens.ts';
 
 export type DropPosition = 'before' | 'after';
 

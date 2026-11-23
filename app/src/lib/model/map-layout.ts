@@ -7,9 +7,9 @@
 // something else covers that cell, and Events beside what they join. A
 // Domain's sheet is drawn around its notes, so it follows them.
 
-import type { Point } from '$lib/types';
+import type { Point } from '#lib/types.ts';
 import type { CmView } from './graph-view';
-import { CONCEPT_MAP } from '$lib/ui/tokens';
+import { CONCEPT_MAP } from '#lib/ui/tokens.ts';
 
 /** The side of a sticky note. */
 export const NOTE = CONCEPT_MAP.note.size;

@@ -13,15 +13,15 @@
 	//   - Search, Hide unmarked, collapse a band, group by Domain or 7W's.
 	import { getContext } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
-	import type { ContextNode, DataAdapter } from '$lib/cp-shared';
-	import type { CmConcept, CmDomain, CmEvent, CmView } from '$lib/model/graph-view';
-	import { addConcept, joinEvent, moveId, patchNode, setOrder, unjoinEvent } from '$lib/model/graph-actions';
-	import { eventStatus, isAttached, nameList } from '$lib/model/status';
-	import { DEFINITION_PARTS, HINTS, NO_SEVEN_W_LABEL, SEVEN_WS, sevenWLabel } from '$lib/canon/steps';
-	import { partOneText } from '$lib/model/definition';
-	import { colorOf } from '$lib/constants/context-types';
-	import type { W } from '$lib/types';
-	import { DRAG_REORDER, EMPTY_HINT, EVENT_MATRIX, INPUT, TOGGLE_SWITCH } from '$lib/ui/tokens';
+	import type { ContextNode, DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmConcept, CmDomain, CmEvent, CmView } from '#lib/model/graph-view.ts';
+	import { addConcept, joinEvent, moveId, patchNode, setOrder, unjoinEvent } from '#lib/model/graph-actions.ts';
+	import { eventStatus, isAttached, nameList } from '#lib/model/status.ts';
+	import { DEFINITION_PARTS, HINTS, NO_SEVEN_W_LABEL, SEVEN_WS, sevenWLabel } from '#lib/canon/steps.ts';
+	import { partOneText } from '#lib/model/definition.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
+	import type { W } from '#lib/types.ts';
+	import { DRAG_REORDER, EMPTY_HINT, EVENT_MATRIX, INPUT, TOGGLE_SWITCH } from '#lib/ui/tokens.ts';
 	import AddField from '../ui/AddField.svelte';
 	import DetailsPopup from '../ui/DetailsPopup.svelte';
 	import ChoiceChips from '../ui/ChoiceChips.svelte';

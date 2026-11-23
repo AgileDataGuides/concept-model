@@ -5,8 +5,8 @@
 //   "Each Customer places one or many Sales Orders."
 //   "Each Sales Order is placed by one Customer."
 
-import type { RuleEnd, RelationshipRule } from '$lib/types';
-import { RULE_WORDS } from '$lib/canon/steps';
+import type { RuleEnd, RelationshipRule } from '#lib/types.ts';
+import { RULE_WORDS } from '#lib/canon/steps.ts';
 
 export type RuleChoice = keyof typeof RULE_WORDS;
 

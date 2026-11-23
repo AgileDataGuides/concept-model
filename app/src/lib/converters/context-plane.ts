@@ -1,5 +1,5 @@
-import type { ContextNode, ContextLink } from '$lib/cp-shared';
-import { getNodeLabels } from '$lib/cp-shared';
+import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
+import { getNodeLabels } from '#lib/cp-shared.ts';
 import type {
 	ConceptModel,
 	Concept,
@@ -11,9 +11,9 @@ import type {
 	MapLayout,
 	Point,
 	Walk
-} from '$lib/types';
-import { MODEL_VERSION } from '$lib/types';
-import { isMetric } from '$lib/model/concept-kind';
+} from '#lib/types.ts';
+import { MODEL_VERSION } from '#lib/types.ts';
+import { isMetric } from '#lib/model/concept-kind.ts';
 
 // Native Concept Model JSON <-> Context Plane { nodes, links }.
 //

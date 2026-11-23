@@ -3,9 +3,9 @@
 	// one-line description, a read-more link when one exists, the app's own
 	// guide line where a step has one, and the switch that marks a step
 	// skipped on purpose, with a note on why.
-	import { stepLabel, type StepCanon } from '$lib/canon/steps';
-	import type { StepNote } from '$lib/types';
-	import { STEP_PANEL } from '$lib/ui/tokens';
+	import { stepLabel, type StepCanon } from '#lib/canon/steps.ts';
+	import type { StepNote } from '#lib/types.ts';
+	import { STEP_PANEL } from '#lib/ui/tokens.ts';
 	import EditableText from '../../ui/EditableText.svelte';
 	import ToggleSwitch from '../../ui/ToggleSwitch.svelte';
 

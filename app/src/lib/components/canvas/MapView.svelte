@@ -17,9 +17,9 @@
 	import { getContext } from 'svelte';
 	import type { Attachment } from 'svelte/attachments';
 	import type { SVGAttributes } from 'svelte/elements';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmRelationship, CmView } from '$lib/model/graph-view';
-	import { setModelFields } from '$lib/model/graph-actions';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmRelationship, CmView } from '#lib/model/graph-view.ts';
+	import { setModelFields } from '#lib/model/graph-actions.ts';
 	import {
 		bendsFor,
 		bounds,
@@ -43,11 +43,11 @@
 		type LineLabel,
 		type LineRules,
 		type Placed
-	} from '$lib/model/map-layout';
-	import { relationshipSentences, relationshipTriple, ruleWords } from '$lib/model/rules';
-	import { colorOf } from '$lib/constants/context-types';
-	import type { Point } from '$lib/types';
-	import { BUTTON, CARD, CONCEPT_MAP, INPUT } from '$lib/ui/tokens';
+	} from '#lib/model/map-layout.ts';
+	import { relationshipSentences, relationshipTriple, ruleWords } from '#lib/model/rules.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
+	import type { Point } from '#lib/types.ts';
+	import { BUTTON, CARD, CONCEPT_MAP, INPUT } from '#lib/ui/tokens.ts';
 	import ToggleSwitch from '../ui/ToggleSwitch.svelte';
 	import { MAP_LAYERS, showLayer, shownLayers, type MapLayer } from './map-layers.svelte';
 

@@ -1,9 +1,9 @@
 // Write side of the canvas. Every change goes through the DataAdapter in
 // graph ids, so the same views work standalone and embedded.
 
-import type { DataAdapter, ContextNode, ContextLink } from '$lib/cp-shared';
+import type { DataAdapter, ContextNode, ContextLink } from '#lib/cp-shared.ts';
 import type { CmConcept, CmEvent, CmView } from './graph-view';
-import type { MapLayout, ParkedItem, Participant, BusinessStory, Scope, StepId, StepNote, Walk } from '$lib/types';
+import type { MapLayout, ParkedItem, Participant, BusinessStory, Scope, StepId, StepNote, Walk } from '#lib/types.ts';
 
 /** A slug id, unique among `existing`. */
 export function uniqueSlug(text: string, existing: Iterable<string>): string {

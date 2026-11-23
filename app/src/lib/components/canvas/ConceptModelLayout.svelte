@@ -12,8 +12,8 @@
 	// through the DataAdapter from context, so the same component works in the
 	// standalone app and embedded in the Context Plane. The host picks the view
 	// (the standalone app from its Toolbar tabs, or from a link).
-	import type { ContextNode, ContextLink } from '$lib/cp-shared';
-	import { readView } from '$lib/model/graph-view';
+	import type { ContextNode, ContextLink } from '#lib/cp-shared.ts';
+	import { readView } from '#lib/model/graph-view.ts';
 	import StepsView from './StepsView.svelte';
 	import MapView from './MapView.svelte';
 	import DefinitionsView from './DefinitionsView.svelte';
@@ -21,7 +21,7 @@
 	import MatrixView from './MatrixView.svelte';
 	import RoleMatrixView from './RoleMatrixView.svelte';
 	import ParkedPanel from './steps/ParkedPanel.svelte';
-	import { STEP_PANEL } from '$lib/ui/tokens';
+	import { STEP_PANEL } from '#lib/ui/tokens.ts';
 
 	let {
 		nodes,

@@ -4,12 +4,12 @@
 	// about a Concept ("Customer name") is parked, not added. Two views: By
 	// story (ConceptsByStory, the default) and All Concepts, grouped by Domain.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmConcept, CmView } from '$lib/model/graph-view';
-	import { addConcept, conceptIsReferenced, moveId, park, patchNode, placeConcept, setOrder } from '$lib/model/graph-actions';
-	import { colorOf } from '$lib/constants/context-types';
-	import { count } from '$lib/model/status';
-	import { CARD, DRAG_REORDER, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmConcept, CmView } from '#lib/model/graph-view.ts';
+	import { addConcept, conceptIsReferenced, moveId, park, patchNode, placeConcept, setOrder } from '#lib/model/graph-actions.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
+	import { count } from '#lib/model/status.ts';
+	import { CARD, DRAG_REORDER, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../../ui/AddField.svelte';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import ConceptsByStory from './ConceptsByStory.svelte';

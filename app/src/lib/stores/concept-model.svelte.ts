@@ -1,8 +1,8 @@
-import type { ConceptModel, Concept, ConceptRelationship, CoreBusinessEvent, CoreBusinessProcess, Domain, BusinessQuestion } from '$lib/types';
-import { MODEL_VERSION } from '$lib/types';
-import { migrateModel } from '$lib/model/migrate';
-import { parkedIdForWalk } from '$lib/model/graph-actions';
-import { hasBothEnds, relationshipSentences, relationshipTriple, ruleToCardinality } from '$lib/model/rules';
+import type { ConceptModel, Concept, ConceptRelationship, CoreBusinessEvent, CoreBusinessProcess, Domain, BusinessQuestion } from '#lib/types.ts';
+import { MODEL_VERSION } from '#lib/types.ts';
+import { migrateModel } from '#lib/model/migrate.ts';
+import { parkedIdForWalk } from '#lib/model/graph-actions.ts';
+import { hasBothEnds, relationshipSentences, relationshipTriple, ruleToCardinality } from '#lib/model/rules.ts';
 import {
 	DEFINITION_STATUSES,
 	NOT_WALKED_LABEL,
@@ -14,8 +14,8 @@ import {
 	STORY_KINDS,
 	WALK_RESOLUTIONS,
 	WALK_RESULTS
-} from '$lib/canon/steps';
-import { buildXlsxBlob, downloadXlsx, type SheetSpec } from '$lib/cp-shared-xlsx';
+} from '#lib/canon/steps.ts';
+import { buildXlsxBlob, downloadXlsx, type SheetSpec } from '#lib/cp-shared-xlsx/index.ts';
 
 function stripDateTimeSuffix(name: string): string {
 	return name.replace(/-\d{4}-\d{2}-\d{2}-\d{6}$/, '');

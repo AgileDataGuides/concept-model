@@ -1,6 +1,6 @@
 <script lang="ts">
 	// A pill-shaped on/off switch (tokens.md § toggle_switch).
-	import { TOGGLE_SWITCH } from '$lib/ui/tokens';
+	import { TOGGLE_SWITCH } from '#lib/ui/tokens.ts';
 
 	let {
 		checked,

@@ -3,12 +3,12 @@
 	// Map, out loud. When the finger gets stuck, decide in the room: draw it,
 	// rule it out of scope, or park it for a future Map.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { park, parkedIdForWalk, setWalk, walkFor } from '$lib/model/graph-actions';
-	import { NOT_WALKED_LABEL, WALK_RESOLUTIONS, WALK_RESULTS } from '$lib/canon/steps';
-	import type { Walk, WalkResolution } from '$lib/types';
-	import { CARD, EMPTY_HINT, INPUT, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { park, parkedIdForWalk, setWalk, walkFor } from '#lib/model/graph-actions.ts';
+	import { NOT_WALKED_LABEL, WALK_RESOLUTIONS, WALK_RESULTS } from '#lib/canon/steps.ts';
+	import type { Walk, WalkResolution } from '#lib/types.ts';
+	import { CARD, EMPTY_HINT, INPUT, TYPE } from '#lib/ui/tokens.ts';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import EditableText from '../../ui/EditableText.svelte';
 	import StateChip from '../../ui/StateChip.svelte';

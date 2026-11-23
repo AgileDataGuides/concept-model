@@ -3,7 +3,7 @@
 	// list of 5 or more items, filtering by name. The caller decides when to
 	// show it. The border takes the list's entity colour at 40. Escape clears
 	// it. Enter calls onEnter when the caller gives one.
-	import { SEARCH_FILTER } from '$lib/ui/tokens';
+	import { SEARCH_FILTER } from '#lib/ui/tokens.ts';
 
 	let {
 		value = $bindable(''),

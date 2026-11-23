@@ -2,11 +2,11 @@
 // converter: the native model to the graph, the graph to RDF, and back.
 
 import { describe, expect, it } from 'vitest';
-import { getLanguage } from '$lib/languages';
+import { getLanguage } from '#lib/languages/index.ts';
 import sample from '../../../../data/saas-revenue-concept-model.json';
 import blueBookSample from '../../../../data/blue-book-retail-concept-model.json';
-import type { ConceptModel } from '$lib/types';
-import { migrateModel } from '$lib/model/migrate';
+import type { ConceptModel } from '#lib/types.ts';
+import { migrateModel } from '#lib/model/migrate.ts';
 import { conceptModelToContextPlane, contextPlaneToConceptModel } from './context-plane';
 
 /** Drop undefined values and empty lists, which mean the same as a missing key. */

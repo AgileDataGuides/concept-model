@@ -2,8 +2,8 @@
 	// The Instructions tab (standalone only), in the same shape as the BEM and
 	// IPC apps. The step list comes from the canon file, so a change to the
 	// book's wording reaches this page too.
-	import { CORE_BUSINESS_EVENTS, STEPS, stepLabel } from '$lib/canon/steps';
-	import type { StepId } from '$lib/types';
+	import { CORE_BUSINESS_EVENTS, STEPS, stepLabel } from '#lib/canon/steps.ts';
+	import type { StepId } from '#lib/types.ts';
 
 	const PROMPTS: Record<StepId, string> = {
 		scope: 'Is this Scope an ocean or a puddle? Suggest a tighter boundary.',

@@ -13,8 +13,8 @@
 // To roll out updated examples to existing visitors, bump SEED_VERSION
 // to today's date and re-publish.
 
-import { applyDemoSeeds } from '$lib/cp-shared-demo-seed';
-import type { ConceptModel } from '$lib/types';
+import { applyDemoSeeds } from '#lib/cp-shared-demo-seed/index.ts';
+import type { ConceptModel } from '#lib/types.ts';
 
 import saasRevenueSeed from '$data/saas-revenue-concept-model.json';
 import blueBookRetailSeed from '$data/blue-book-retail-concept-model.json';

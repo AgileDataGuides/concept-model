@@ -1,5 +1,5 @@
 <script lang="ts" module>
-	import type { StoryKind } from '$lib/types';
+	import type { StoryKind } from '#lib/types.ts';
 
 	/** A story being filled in on the blank card, before Add story. */
 	class StoryDraft {
@@ -40,12 +40,12 @@
 	// blank card above the list, title and story together, and added in one go.
 	// The draft stays with its model until it is added.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { setModelFields, uniqueSlug } from '$lib/model/graph-actions';
-	import { STORY_KINDS } from '$lib/canon/steps';
-	import type { BusinessStory } from '$lib/types';
-	import { BUTTON, CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { setModelFields, uniqueSlug } from '#lib/model/graph-actions.ts';
+	import { STORY_KINDS } from '#lib/canon/steps.ts';
+	import type { BusinessStory } from '#lib/types.ts';
+	import { BUTTON, CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '#lib/ui/tokens.ts';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import EditableText from '../../ui/EditableText.svelte';
 	import MultiChoiceChips from '../../ui/MultiChoiceChips.svelte';

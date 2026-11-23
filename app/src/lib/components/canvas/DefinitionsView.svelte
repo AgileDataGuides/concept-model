@@ -13,14 +13,14 @@
 	// jumps to the first match. A Concept named in a Definition is a link that
 	// jumps the same way.
 	import { onDestroy, tick } from 'svelte';
-	import type { ContextNode } from '$lib/cp-shared';
-	import type { CmConcept, CmView } from '$lib/model/graph-view';
-	import { relationshipSentences, relationshipTriple } from '$lib/model/rules';
-	import { DEFINITION_PARTS, DEFINITION_STATUSES } from '$lib/canon/steps';
-	import { partOneText } from '$lib/model/definition';
-	import { colorOf } from '$lib/constants/context-types';
-	import type { DefinitionStatus } from '$lib/types';
-	import { CARD, CARD_LIST_DIVIDER, DEFINITIONS_RAIL, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, STEP_PANEL, STEP_RAIL, TYPE } from '$lib/ui/tokens';
+	import type { ContextNode } from '#lib/cp-shared.ts';
+	import type { CmConcept, CmView } from '#lib/model/graph-view.ts';
+	import { relationshipSentences, relationshipTriple } from '#lib/model/rules.ts';
+	import { DEFINITION_PARTS, DEFINITION_STATUSES } from '#lib/canon/steps.ts';
+	import { partOneText } from '#lib/model/definition.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
+	import type { DefinitionStatus } from '#lib/types.ts';
+	import { CARD, CARD_LIST_DIVIDER, DEFINITIONS_RAIL, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, STEP_PANEL, STEP_RAIL, TYPE } from '#lib/ui/tokens.ts';
 	import DetailsPopup from '../ui/DetailsPopup.svelte';
 	import LinkedText from '../ui/LinkedText.svelte';
 	import SearchFilter from '../ui/SearchFilter.svelte';

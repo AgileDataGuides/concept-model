@@ -2,10 +2,10 @@
 // Events tab, derived from the data.
 // Nothing here is stored. Hint wording lives in canon/steps.ts.
 
-import type { StepId } from '$lib/types';
+import type { StepId } from '#lib/types.ts';
 import type { CmView } from './graph-view';
 import { hasBothEnds } from './rules';
-import { CONCEPT_COUNT, HINTS, MAX_MODELING_ROLES_PER_PERSON, MODELING_ROLES, QUESTION_COUNT, SOFTWARE_WORDS } from '$lib/canon/steps';
+import { CONCEPT_COUNT, HINTS, MAX_MODELING_ROLES_PER_PERSON, MODELING_ROLES, QUESTION_COUNT, SOFTWARE_WORDS } from '#lib/canon/steps.ts';
 
 export interface StepStatus {
 	/** Something has been captured for this step. */

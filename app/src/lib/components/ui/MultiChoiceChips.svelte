@@ -2,7 +2,7 @@
 	// Pick values from a short closed list. `max` caps how many of the `limited`
 	// values can be on at once (all values when `limited` is not given). At the
 	// limit those chips are disabled, never silently swapped.
-	import { CHOICE_CHIPS } from '$lib/ui/tokens';
+	import { CHOICE_CHIPS } from '#lib/ui/tokens.ts';
 
 	let {
 		options,

@@ -2,13 +2,13 @@
 	// Step 1 - Identify the Scope: the boundary, how it is sliced, and the
 	// Domains it covers. Concepts are placed in a Domain in Step 4.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { moveId, patchNode, setModelFields, setOrder } from '$lib/model/graph-actions';
-	import { SCOPE_SLICES } from '$lib/canon/steps';
-	import { colorOf } from '$lib/constants/context-types';
-	import type { ScopeSlice } from '$lib/types';
-	import { CARD, DRAG_REORDER, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { moveId, patchNode, setModelFields, setOrder } from '#lib/model/graph-actions.ts';
+	import { SCOPE_SLICES } from '#lib/canon/steps.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
+	import type { ScopeSlice } from '#lib/types.ts';
+	import { CARD, DRAG_REORDER, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../../ui/AddField.svelte';
 	import ChoiceChips from '../../ui/ChoiceChips.svelte';
 	import EditableText from '../../ui/EditableText.svelte';

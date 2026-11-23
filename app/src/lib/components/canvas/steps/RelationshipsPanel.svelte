@@ -4,10 +4,10 @@
 	// between the same two Concepts are two lines. Both verbs, each way, are
 	// set here. Step 7 adds only the how-many, and reads the verbs from here.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmRelationship, CmView } from '$lib/model/graph-view';
-	import { addConcept, addRelationship, patchLink } from '$lib/model/graph-actions';
-	import { BUTTON, CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmRelationship, CmView } from '#lib/model/graph-view.ts';
+	import { addConcept, addRelationship, patchLink } from '#lib/model/graph-actions.ts';
+	import { BUTTON, CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '#lib/ui/tokens.ts';
 	import ConceptPicker from '../../ui/ConceptPicker.svelte';
 	import EditableText from '../../ui/EditableText.svelte';
 

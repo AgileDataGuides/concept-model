@@ -1,4 +1,4 @@
-import type { ConceptModel } from '$lib/types';
+import type { ConceptModel } from '#lib/types.ts';
 
 /**
  * The Context Plane flags a `global_concept` as a Concept or a Metric on its

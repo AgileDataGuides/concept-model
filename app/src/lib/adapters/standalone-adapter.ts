@@ -1,13 +1,13 @@
-import type { DataAdapter, ContextNode, ContextLink } from '$lib/cp-shared';
-import { getNodeLabels } from '$lib/cp-shared';
-import type { ConceptModelStore } from '$lib/stores/concept-model.svelte';
-import type { Concept, ConceptRelationship, CoreBusinessEvent, CoreBusinessProcess, Domain, BusinessQuestion } from '$lib/types';
+import type { DataAdapter, ContextNode, ContextLink } from '#lib/cp-shared.ts';
+import { getNodeLabels } from '#lib/cp-shared.ts';
+import type { ConceptModelStore } from '#lib/stores/concept-model.svelte.ts';
+import type { Concept, ConceptRelationship, CoreBusinessEvent, CoreBusinessProcess, Domain, BusinessQuestion } from '#lib/types.ts';
 import {
 	conceptModelToContextPlane,
 	contextPlaneToConceptModel,
 	graphId,
 	modelFieldsFromGraph
-} from '$lib/converters/context-plane';
+} from '#lib/converters/context-plane.ts';
 
 type NodeKind = 'model' | 'concept' | 'event' | 'process' | 'domain' | 'question';
 

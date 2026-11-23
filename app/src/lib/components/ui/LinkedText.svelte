@@ -1,9 +1,9 @@
 <script lang="ts">
 	// A Definition's text with the other Concepts it names as links
 	// (tokens.md cards.concept_link). One click opens that Concept.
-	import type { CmView } from '$lib/model/graph-view';
-	import { linkConcepts } from '$lib/model/definition';
-	import { CONCEPT_LINK } from '$lib/ui/tokens';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { linkConcepts } from '#lib/model/definition.ts';
+	import { CONCEPT_LINK } from '#lib/ui/tokens.ts';
 
 	let { text, cm, selfId, onOpen }: { text: string; cm: CmView; selfId: string; onOpen: (conceptId: string) => void } = $props();
 

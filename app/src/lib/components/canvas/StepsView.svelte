@@ -5,13 +5,13 @@
 	// step blocks another. Back and Next under the panel move one step either
 	// way and lock nothing. Each row's status is derived from the data.
 	import { getContext } from 'svelte';
-	import type { ContextNode, DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { setStepNote } from '$lib/model/graph-actions';
-	import { stepStatus } from '$lib/model/status';
-	import { PARKED_LIST_NAME, STEPS, getStep, stepLabel } from '$lib/canon/steps';
-	import type { StepId } from '$lib/types';
-	import { STEP_NAV, STEP_PANEL, STEP_RAIL } from '$lib/ui/tokens';
+	import type { ContextNode, DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { setStepNote } from '#lib/model/graph-actions.ts';
+	import { stepStatus } from '#lib/model/status.ts';
+	import { PARKED_LIST_NAME, STEPS, getStep, stepLabel } from '#lib/canon/steps.ts';
+	import type { StepId } from '#lib/types.ts';
+	import { STEP_NAV, STEP_PANEL, STEP_RAIL } from '#lib/ui/tokens.ts';
 	import QuietHint from '../ui/QuietHint.svelte';
 	import DetailsPopup from '../ui/DetailsPopup.svelte';
 	import MapView from './MapView.svelte';

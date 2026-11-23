@@ -17,12 +17,12 @@
 // Mode-agnostic like the canvas: it reads the view model, never the store.
 
 import { mount, unmount } from 'svelte';
-import type { DataAdapter } from '$lib/cp-shared';
+import type { DataAdapter } from '#lib/cp-shared.ts';
 import latinUrl from '@fontsource/caveat-brush/files/caveat-brush-latin-400-normal.woff2?url';
 import latinExtUrl from '@fontsource/caveat-brush/files/caveat-brush-latin-ext-400-normal.woff2?url';
 import unicode from '@fontsource/caveat-brush/unicode.json';
-import type { CmView } from '$lib/model/graph-view';
-import { CONCEPT_MAP } from '$lib/ui/tokens';
+import type { CmView } from '#lib/model/graph-view.ts';
+import { CONCEPT_MAP } from '#lib/ui/tokens.ts';
 import MapView from './MapView.svelte';
 import { ALL_MAP_LAYERS, type MapLayer } from './map-layers.svelte';
 

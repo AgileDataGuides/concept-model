@@ -4,14 +4,14 @@
 	// Relationship, and some Events are Concepts too (a Sales Order). The
 	// canon's Step 8, moved to a tab of its own beside the Business Event Matrix.
 	import { getContext } from 'svelte';
-	import type { ContextNode, DataAdapter } from '$lib/cp-shared';
-	import type { CmEvent, CmView } from '$lib/model/graph-view';
-	import { addConcept, joinEvent, moveId, patchNode, setOrder, unjoinEvent } from '$lib/model/graph-actions';
-	import { relationshipTriple } from '$lib/model/rules';
-	import { eventStatus } from '$lib/model/status';
-	import { CORE_BUSINESS_EVENTS } from '$lib/canon/steps';
-	import { colorOf } from '$lib/constants/context-types';
-	import { CARD, CHOICE_CHIPS, DRAG_REORDER, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, STEP_PANEL, TYPE } from '$lib/ui/tokens';
+	import type { ContextNode, DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmEvent, CmView } from '#lib/model/graph-view.ts';
+	import { addConcept, joinEvent, moveId, patchNode, setOrder, unjoinEvent } from '#lib/model/graph-actions.ts';
+	import { relationshipTriple } from '#lib/model/rules.ts';
+	import { eventStatus } from '#lib/model/status.ts';
+	import { CORE_BUSINESS_EVENTS } from '#lib/canon/steps.ts';
+	import { colorOf } from '#lib/constants/context-types.ts';
+	import { CARD, CHOICE_CHIPS, DRAG_REORDER, EMPTY_HINT, INPUT, ROW_ACTIONS, SEARCH_FILTER, STEP_PANEL, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../ui/AddField.svelte';
 	import ConceptPicker from '../ui/ConceptPicker.svelte';
 	import DetailsPopup from '../ui/DetailsPopup.svelte';

@@ -25,15 +25,15 @@
 
 <script lang="ts">
 	import { getContext } from 'svelte';
-	import type { ContextLink, ContextNode, DataAdapter } from '$lib/cp-shared';
-	import ExportMenu, { type ExportMenuGroup } from '$lib/components/canvas/ExportMenu.svelte';
+	import type { ContextLink, ContextNode, DataAdapter } from '#lib/cp-shared.ts';
+	import ExportMenu, { type ExportMenuGroup } from '#lib/components/canvas/ExportMenu.svelte';
 	// By name rather than through the registry, so the bundler can leave out most of the languages this app never uses
-	import { rdfXml, turtle } from '$lib/languages';
-	import type { ConceptModelStore } from '$lib/stores/concept-model.svelte';
-	import { readView } from '$lib/model/graph-view';
-	import { mapSvg } from '$lib/components/canvas/map-svg';
-	import { shownLayers } from '$lib/components/canvas/map-layers.svelte';
-	import { TIER3_TABS } from '$lib/ui/tokens';
+	import { rdfXml, turtle } from '#lib/languages/index.ts';
+	import type { ConceptModelStore } from '#lib/stores/concept-model.svelte.ts';
+	import { readView } from '#lib/model/graph-view.ts';
+	import { mapSvg } from '#lib/components/canvas/map-svg.ts';
+	import { shownLayers } from '#lib/components/canvas/map-layers.svelte.ts';
+	import { TIER3_TABS } from '#lib/ui/tokens.ts';
 
 	const store = getContext<ConceptModelStore>('cmStore');
 	const adapter = getContext<DataAdapter>('dataAdapter');

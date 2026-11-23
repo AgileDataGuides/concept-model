@@ -4,7 +4,7 @@
 // tokens.md wins and this file is stale. The app keeps its own copy because
 // the public repo does not bundle @context-plane/shared/design-tokens.
 
-import type { W } from '$lib/types';
+import type { W } from '#lib/types.ts';
 
 export const BUTTON = {
 	/** buttons.secondary_slate */

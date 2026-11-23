@@ -6,10 +6,10 @@
 	// or park them as a detailed attribute or a measurement. A selection that
 	// names an existing Concept offers that Concept instead of a new one.
 	import type { Attachment } from 'svelte/attachments';
-	import type { CmView } from '$lib/model/graph-view';
-	import type { ParkedKind } from '$lib/types';
-	import { conceptNamed, markConcepts } from '$lib/model/definition';
-	import { BUTTON, INPUT, STORY_TEXT, TYPE } from '$lib/ui/tokens';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import type { ParkedKind } from '#lib/types.ts';
+	import { conceptNamed, markConcepts } from '#lib/model/definition.ts';
+	import { BUTTON, INPUT, STORY_TEXT, TYPE } from '#lib/ui/tokens.ts';
 
 	let {
 		text,

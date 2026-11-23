@@ -5,12 +5,12 @@
 	// picked on the line above the add field before the person is added, and stay
 	// editable on the card.
 	import { getContext } from 'svelte';
-	import type { DataAdapter } from '$lib/cp-shared';
-	import type { CmView } from '$lib/model/graph-view';
-	import { setModelFields, uniqueSlug } from '$lib/model/graph-actions';
-	import { MAX_MODELING_ROLES_PER_PERSON, MODELING_ROLES, PARTICIPANT_ROLES } from '$lib/canon/steps';
-	import type { Participant, ParticipantRole } from '$lib/types';
-	import { CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '$lib/ui/tokens';
+	import type { DataAdapter } from '#lib/cp-shared.ts';
+	import type { CmView } from '#lib/model/graph-view.ts';
+	import { setModelFields, uniqueSlug } from '#lib/model/graph-actions.ts';
+	import { MAX_MODELING_ROLES_PER_PERSON, MODELING_ROLES, PARTICIPANT_ROLES } from '#lib/canon/steps.ts';
+	import type { Participant, ParticipantRole } from '#lib/types.ts';
+	import { CARD, EMPTY_HINT, INPUT, ROW_ACTIONS, TYPE } from '#lib/ui/tokens.ts';
 	import AddField from '../../ui/AddField.svelte';
 	import EditableText from '../../ui/EditableText.svelte';
 	import MultiChoiceChips from '../../ui/MultiChoiceChips.svelte';

@@ -1,7 +1,7 @@
 <script lang="ts">
 	// A short list of lines, like a Definition's examples. Click a line to
 	// edit it, clear it to remove it, or add a new one with Enter.
-	import { INPUT, ROW_ACTIONS } from '$lib/ui/tokens';
+	import { INPUT, ROW_ACTIONS } from '#lib/ui/tokens.ts';
 	import AddField from './AddField.svelte';
 	import EditableText from './EditableText.svelte';
 

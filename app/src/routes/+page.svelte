@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount, setContext } from 'svelte';
 	import { page } from '$app/state';
-	import { replaceState } from '$app/navigation';
-	import { createConceptModelStore, UnsavedChangesError } from '$lib/stores/concept-model.svelte';
-	import { createStandaloneAdapter } from '$lib/adapters/standalone-adapter';
-	import { conceptModelToContextPlane, contextPlaneToConceptModel } from '$lib/converters/context-plane';
-	import type { DataAdapter, ContextNode, ContextLink } from '$lib/cp-shared';
+	import { goto } from '$app/navigation';
+	import { createConceptModelStore, UnsavedChangesError } from '#lib/stores/concept-model.svelte.ts';
+	import { createStandaloneAdapter } from '#lib/adapters/standalone-adapter.ts';
+	import { conceptModelToContextPlane, contextPlaneToConceptModel } from '#lib/converters/context-plane.ts';
+	import type { DataAdapter, ContextNode, ContextLink } from '#lib/cp-shared.ts';
 	// By name rather than through the registry, so the bundler can leave out most of the languages this app never uses
-	import { detectRdfLanguage, rdfXml, turtle } from '$lib/languages';
-	import Toolbar, { TABS } from '$lib/components/Toolbar.svelte';
-	import Instructions from '$lib/components/Instructions.svelte';
-	import ConceptModelLayout from '$lib/components/canvas/ConceptModelLayout.svelte';
-	import { applyConceptModelDemoSeeds } from '$lib/stores/demo-seed';
+	import { detectRdfLanguage, rdfXml, turtle } from '#lib/languages/index.ts';
+	import Toolbar, { TABS } from '#lib/components/Toolbar.svelte';
+	import Instructions from '#lib/components/Instructions.svelte';
+	import ConceptModelLayout from '#lib/components/canvas/ConceptModelLayout.svelte';
+	import { applyConceptModelDemoSeeds } from '#lib/stores/demo-seed.ts';
 
 	const store = createConceptModelStore();
 	setContext('cmStore', store);
@@ -26,16 +26,16 @@
 
 	$effect(() => {
 		if (!loaded) return;
-		// Compare against the real address bar: replaceState does not update page.url
+		// Compare against the real address bar: a shallow goto does not update page.url
 		const url = new URL(window.location.href);
 		url.searchParams.set('tab', activeTab);
 		if (activeTab === 'steps' && activeStep) url.searchParams.set('step', activeStep);
 		else url.searchParams.delete('step');
-		if (url.href !== window.location.href) replaceState(url, page.state);
+		if (url.href !== window.location.href) goto(url, { shallow: true, replace: true, state: page.state });
 	});
 	const CANVAS_VIEWS = ['map', 'definitions', 'parked', 'events', 'matrix', 'roles'] as const;
 	type CanvasView = (typeof CANVAS_VIEWS)[number] | 'steps';
-	const canvasView = $derived<CanvasView>((CANVAS_VIEWS as readonly string[]).includes(activeTab) ? (activeTab as CanvasView) : 'steps');
+	const canvasView = $derived<CanvasView>((CANVAS_VIEWS as readonly string[]).includes(activeTab) ? activeTab as CanvasView : 'steps');
 	let loaded = $state(false);
 	let version = $state(0);
 
@@ -171,7 +171,7 @@
 	});
 </script>
 
-<svelte:window onclick={handleClickOutsideSwitcher} />
+<svelte:window onclick={handleClickOutsideSwitcher}></svelte:window>
 
 <!-- App Header (dark) -->
 <header class="bg-slate-900 text-white px-6 py-3 shrink-0">
@@ -184,12 +184,23 @@
 			<div class="flex items-center gap-2" data-model-switcher>
 				<div class="relative">
 					<button
-						onclick={() => (showSwitcher = !showSwitcher)}
+						onclick={() => showSwitcher = !showSwitcher}
 						class="flex items-center gap-2 px-3 py-1.5 rounded-lg transition-colors hover:bg-slate-800 text-sm"
 					>
 						<span class="text-slate-300">{store.getModel().name}</span>
-						<svg class="w-3.5 h-3.5 text-slate-400 transition-transform {showSwitcher ? 'rotate-180' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+
+						<svg
+							class="w-3.5 h-3.5 text-slate-400 transition-transform {showSwitcher ? 'rotate-180' : ''}"
+							fill="none"
+							stroke="currentColor"
+							viewBox="0 0 24 24"
+						>
+							<path
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								stroke-width="2"
+								d="M19 9l-7 7-7-7"
+							></path>
 						</svg>
 					</button>
 					{#if showSwitcher}
@@ -208,7 +219,11 @@
 					<button onclick={handleNew} class="px-3 py-1.5 text-sm font-medium rounded-lg bg-emerald-600 text-white hover:bg-emerald-500 transition-colors">Create</button>
 					<button onclick={() => { showNew = false; newModelName = ''; }} class="px-3 py-1.5 text-sm font-medium rounded-lg text-slate-400 hover:text-slate-200 transition-colors">Cancel</button>
 				{:else}
-					<button onclick={() => (showNew = true)} class="px-3 py-1.5 text-sm font-medium rounded-lg text-slate-300 border border-slate-600 hover:bg-slate-800 transition-colors">New Model</button>
+					<button
+						onclick={() => showNew = true}
+						class="px-3 py-1.5 text-sm font-medium rounded-lg text-slate-300 border border-slate-600 hover:bg-slate-800 transition-colors"
+					>New Model</button>
+
 					<!-- Import sits next to New Model because Import IS a creation
 					     action — it always lands as a brand-new concept model
 					     alongside the existing ones, never overwriting the current one. -->
@@ -225,16 +240,21 @@
 </header>
 
 {#if loaded}
-	<div class="px-6 py-3 border-b border-slate-200 bg-white shrink-0">
-		<Toolbar bind:activeTab {nodes} {links} />
-	</div>
+	<div
+		class="px-6 py-3 border-b border-slate-200 bg-white shrink-0"
+	><Toolbar bind:activeTab nodes={nodes} links={links} /></div>
 	<div class="flex-1 overflow-hidden">
 		{#if activeTab === 'instructions'}
 			<div class="h-full overflow-y-auto p-6">
 				<Instructions />
 			</div>
 		{:else}
-			<ConceptModelLayout {nodes} {links} view={canvasView} bind:step={activeStep} />
+			<ConceptModelLayout
+				nodes={nodes}
+				links={links}
+				view={canvasView}
+				bind:step={activeStep}
+			/>
 		{/if}
 	</div>
 {:else}
